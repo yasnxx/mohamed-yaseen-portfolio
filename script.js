@@ -197,7 +197,7 @@ const pad = n => String(n).padStart(2, '0');
 /* ---------- config → DOM ---------- */
 $$('[data-brand-name]').forEach(e => e.textContent = CONFIG.name);
 $$('[data-brand-mail]').forEach(e => { e.textContent = CONFIG.email; e.href = 'mailto:' + CONFIG.email; });
-document.title = CONFIG.name + '. — Full Stack Developer';
+document.title = CONFIG.name + '. — Cloud Engineer';
 $$('[data-full-name]').forEach(e => e.textContent = CONFIG.fullName);
 
 /* ---------- render data ---------- */
