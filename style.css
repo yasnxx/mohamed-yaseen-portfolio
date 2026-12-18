@@ -550,24 +550,3 @@ body.modal-open{overflow:hidden}
 #resumeBtn {
   animation: resumeShake 2.5s ease-in-out infinite;
 }
-
-@keyframes resumeShake {
-  0%, 85%, 100% {
-    transform: translateX(0) rotate(0);
-  }
-  87% {
-    transform: translateX(-2px) rotate(-2deg);
-  }
-  89% {
-    transform: translateX(2px) rotate(2deg);
-  }
-  91% {
-    transform: translateX(-2px) rotate(-2deg);
-  }
-  93% {
-    transform: translateX(2px) rotate(2deg);
-  }
-  95% {
-    transform: translateX(0) rotate(0);
-  }
-}
